@@ -52,3 +52,5 @@ Spegnere su un nodo: `/opt/proxreport-ui/installa-ui.sh disattiva`.
 Resa nella UI di DA-PX-01 verificata da Riccardo il 13/12 («Sì, funziona»).
 Trappole: il browser può chiedere di accettare il certificato anche per :8007 (il
 pannello mostra il link); «Esegui ora» non provato dal vivo (manda il report vero).
+
+- 13/12: pannello nella UI acceso anche a DTS (DTS-PX-UP, DTS-PX-DOWN, DTS-PX-04), dal ramo `pve-ui` copiato a mano; `main` non lo contiene ancora: la fusione su main è un rilascio ai clienti e aspetta il sì di Riccardo.
