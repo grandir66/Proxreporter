@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-13 — pannello nella UI di Proxmox (ramo `pve-ui`, non su main)
+
+- Nuova cartella `pve_ui/`: gruppo «ProxReporter» nel menu del nodo (Stato con «Esegui
+  ora», Report, Configurazione), servizio `proxreporter-ui` sulla porta 8007 che verifica
+  il ticket di Proxmox (Sys.Audit per leggere, Sys.Modify per eseguire e cambiare) e
+  inoltra agli altri nodi del cluster. Perché: Riccardo voleva ProxReporter dentro la UI
+  di Proxmox, con la tecnica di ANAS ma senza toccare il codice Perl di pveproxy.
+- Si accende nodo per nodo con `installa-ui.sh attiva`; i file stanno in
+  `/opt/proxreport-ui`, fuori dall'auto-aggiornamento, quindi i clienti non ricevono niente.
+  Le sezioni che il file centrale riscrive (syslog, smtp, alerts, hardware_*, pve_monitor)
+  sono in sola lettura; i segreti non escono mai, si possono solo sostituire.
+- Acceso il 13/12 su DA-PX-01…05 (DA-PX-06 non risponde in ssh).
+
 ## 2026-10-19 — 2.22.0, installazione remota in un comando
 
 - `configure` legge gli accessi da `accessi.json` lasciato dal comando unico di

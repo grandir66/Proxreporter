@@ -40,3 +40,14 @@ aggiunge, non si rinomina. Il Manager scarica il commit fissato in RIFERIMENTO.
 
 Report e audit sui nodi Proxmox dei clienti: CSV/HTML, SFTP, GELF, heartbeat orario, monitor hardware (SMART, RAID, ECC).
 Stato: **manutenzione**. Si installa e **si auto-aggiorna dal repo GitHub**: archiviare il repo romperebbe i clienti.
+
+## Pannello nella UI di Proxmox (13/12/2026, ramo `pve-ui`)
+
+`pve_ui/`: menu «ProxReporter» nella UI (Stato/Esegui ora, Report, Configurazione) +
+servizio `proxreporter-ui` su :8007 che verifica il ticket PVE con pveproxy locale.
+Acceso su DA-PX-01…05 con `/opt/proxreport-ui/installa-ui.sh attiva`; copie del template
+in `/root/index.html.tpl.bak-*`; hook apt `/etc/apt/apt.conf.d/80proxreporter-ui`.
+**Non è su main** (main = rilascio ai clienti): fonderlo solo col sì di Riccardo.
+Spegnere su un nodo: `/opt/proxreport-ui/installa-ui.sh disattiva`.
+Trappole: il browser può chiedere di accettare il certificato anche per :8007 (il
+pannello mostra il link); «Esegui ora» non provato dal vivo (manda il report vero).
