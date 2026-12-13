@@ -49,5 +49,6 @@ Acceso su DA-PX-01…05 con `/opt/proxreport-ui/installa-ui.sh attiva`; copie de
 in `/root/index.html.tpl.bak-*`; hook apt `/etc/apt/apt.conf.d/80proxreporter-ui`.
 **Non è su main** (main = rilascio ai clienti): fonderlo solo col sì di Riccardo.
 Spegnere su un nodo: `/opt/proxreport-ui/installa-ui.sh disattiva`.
+Resa nella UI di DA-PX-01 verificata da Riccardo il 13/12 («Sì, funziona»).
 Trappole: il browser può chiedere di accettare il certificato anche per :8007 (il
 pannello mostra il link); «Esegui ora» non provato dal vivo (manda il report vero).
