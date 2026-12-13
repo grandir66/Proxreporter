@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-13 — pannello nella UI di Proxmox (ramo `pve-ui`, non su main)
+## 2.23.0 — 2026-12-13 — pannello nella UI di Proxmox
 
 - Nuova cartella `pve_ui/`: gruppo «ProxReporter» nel menu del nodo (Stato con «Esegui
   ora», Report, Configurazione), servizio `proxreporter-ui` sulla porta 8007 che verifica

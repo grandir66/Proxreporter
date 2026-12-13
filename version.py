@@ -13,10 +13,10 @@ Copyright (c) 2024-2026 Domarc SRL - Tutti i diritti riservati.
 # MAJOR: modifiche incompatibili
 # MINOR: nuove funzionalità retrocompatibili
 # PATCH: bug fix retrocompatibili
-__version__ = "2.22.0"
+__version__ = "2.23.0"
 
 # Build date (aggiornato automaticamente)
-__build_date__ = "2026-10-13"
+__build_date__ = "2026-12-13"
 
 # Informazioni complete
 VERSION_INFO = {
